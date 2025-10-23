@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain_groq  
+groq            
+langchain-community
+rapidocr-onnxruntime
+rapidocr
+python-dotenv 
+streamlit
+ddgs
